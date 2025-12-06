@@ -1,0 +1,14 @@
+{
+  "name": "xhs-js-sdk",
+  "version": "3.9.3",
+  "description": "小红书JSSDK",
+  "main": "src/index.js",
+  "keywords": [
+    "xhs",
+    "jssdk"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mxsyx/xhs-js-sdk.git"
+  }
+}
